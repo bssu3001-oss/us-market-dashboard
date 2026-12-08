@@ -6,13 +6,13 @@
   "rsi": 37.6,
   "mom4": -4.48,
   "from_hi": -7.5,
-  "vix": 23.4,
-  "dxy": 104.67,
+  "vix": 23.3,
+  "dxy": 104.64,
   "tnx": 5.0,
-  "crude": 89.6,
-  "gold": 3804.0,
-  "gold_pct": 0.55,
-  "usdkrw": 1313.0,
+  "crude": 89.5,
+  "gold": 3810.0,
+  "gold_pct": 0.66,
+  "usdkrw": 1320.0,
   "nasdaq": 23826.04,
   "nasdaq_pct": 0,
   "eem": 58.03,
@@ -22,6 +22,6 @@
   "score_pct": 40,
   "score_label": "조심",
   "score_emoji": "⚠️",
-  "score_desc": "이평선 역배열 (RSI 38) / VIX 23.4 / 10Y금리 5.00% / DXY 104.7",
-  "updated_at": "2026-12-08 06:20 KST"
+  "score_desc": "이평선 역배열 (RSI 38) / VIX 23.3 / 10Y금리 5.00% / DXY 104.6",
+  "updated_at": "2026-12-08 16:22 KST"
 }
